@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>For Ashna 💜</title>
+  <style>
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #f3c4ff, #ffd1e8);
+      font-family: Arial, sans-serif;
+    }
+    .card {
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 22px;
+      width: 360px;
+      text-align: center;
+      box-shadow: 0 14px 35px rgba(0,0,0,0.18);
+    }
+    h1 {
+      color: #8a2be2;
+      margin-bottom: 10px;
+    }
+    p {
+      color: #444;
+      line-height: 1.7;
+      font-size: 15px;
+    }
+    input, button {
+      width: 90%;
+      padding: 11px;
+      margin-top: 10px;
+      border-radius: 12px;
+      border: 1px solid #ccc;
+      font-size: 15px;
+    }
+    button {
+      background: linear-gradient(135deg, #8a2be2, #ff69b4);
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    #page2 {
+      display: none;
+    }
+    .heart {
+      font-size: 26px;
+      margin-bottom: 10px;
+    }
+    .note {
+      font-size: 12px;
+      color: #777;
+      margin-top: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- PAGE 1 -->
+  <div class="card" id="page1">
+    <h1>💜 Hey Ashna 💜</h1>
+    <p>Enter the secret word</p>
+
+    <input type="password" id="pass" placeholder="Only you 🫶" />
+    <button onclick="check()">Open</button>
+
+    <div class="note">A small surprise 🌸</div>
+  </div>
+
+  <!-- PAGE 2 -->
+  <div class="card" id="page2">
+    <div class="heart">💗</div>
+    <p>
+      Jab last time propose kiya tha main aapko,<br>
+      itna bura tha ke aapne gaali di thi mujhe 😭<br><br>
+
+      Is dafa main thora soch ke,<br>
+      thora sambhal ke kar raha hoon,<br>
+      kyun ke tum mere liye important ho.<br><br>
+
+      <strong>To will you accept my proposal? 👉👈</strong>
+    </p>
+
+    <div class="note">No pressure. Just honesty 💜</div>
+  </div>
+
+  <script>
+    function check() {
+      const password = document.getElementById("pass").value;
+      if (password === "aang ka gola") {
+        document.getElementById("page1").style.display = "none";
+        document.getElementById("page2").style.display = "block";
+      } else {
+        alert("Wrong password 😭 Try again");
+      }
+    }
+  </script>
+
+</body>
+</html>
